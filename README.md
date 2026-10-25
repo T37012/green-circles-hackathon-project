@@ -1,1 +1,3 @@
 # green-circles-hackathon-project
+this program was created with AI as a group in the green circles hackathon challenge in Manchester. we were split into many teams to each try and solve problems for boroughs in Manchester. the aim of this program was to create a more up to date software for tram networks for the older population in Stockport, it also aims to assist in the main foreign languages in Stockport. the new UI is much more user friendly than the current software in place for trams as it also provides alternate ways to book, such as with voice.
+this project took roughly 7 hours with 11 team members, from coming up with the idea all the way to presenting it in front of every other team.
